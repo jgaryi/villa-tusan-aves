@@ -145,3 +145,9 @@ footer #corte { margin-inline-start: auto; text-align: end; }
     align-self: center;
   }
 }
+
+@media (max-width: 650px) {
+  .team-intro-text { display: contents; }
+  .team-intro .team-logo { grid-row: 2; }
+  .team-intro-text h2 { margin-bottom: 0; }
+}
