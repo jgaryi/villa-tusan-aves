@@ -147,7 +147,7 @@ window.IDIOMAS = {
     "donde": "Dónde buscarla",
     "resultadoPiloto": "En esta evaluación inicial confirmamos 18 especies de aves junto al reservorio. Esta cifra podría aumentar con nuevas grabaciones. En las áreas verdes de la zona baja, que aún no se han incluido en la evaluación, quedan aves por descubrir.",
     "enlaceVu": "Consultar la evaluación del huerequeque",
-    "guiaUso": "Puedes buscar cada especie por su nombre común o científico. En su ficha encontrarás una fotografía e información sobre dónde vive, qué come, cuándo suele estar activa y dónde buscarla. Para familiarizarte con su canto o su llamada, puedes escuchar una grabación pública de referencia de categoría A. Debajo de cada fotografía y de cada audio figura el crédito de su autor.",
+    "guiaUso": "Puedes buscar cada especie por su nombre común o científico. En su ficha encontrarás una fotografía e información sobre dónde vive, qué come, cuándo suele estar activa y dónde buscarla. Para familiarizarte con su canto o su llamada, puedes escuchar una grabación pública de referencia. Debajo de cada fotografía y de cada audio figura el crédito de su autor.",
     "metEspecies": "Especies confirmadas",
     "metEquipos": "Grabadoras AudioMoth instaladas",
     "metVu": "Especie vulnerable (VU) · UICN mundial",
