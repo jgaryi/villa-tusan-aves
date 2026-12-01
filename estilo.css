@@ -34,21 +34,18 @@
 .languages a[aria-current="page"] { background: var(--pine); color: #fffdf5; }
 .languages a:hover:not([aria-current]) { background: var(--soft); }
 .hero-text #avisoChino { font-size: 14px; color: var(--gold); margin: 12px 0 0; }
-#equipo-perfiles > summary {
-  display: flex; align-items: center; gap: .9rem; width: fit-content; max-width: 100%;
-  min-height: 48px; list-style: none; cursor: pointer;
-  font: 400 clamp(1.35rem, 2vw, 1.65rem)/1.2 Georgia, serif;
+.team-intro {
+  display: grid; grid-template-columns: minmax(0, 700px) minmax(140px, 1fr);
+  align-items: center; gap: clamp(24px, 5vw, 72px); margin-bottom: 2rem;
 }
-#equipo-perfiles > summary::-webkit-details-marker { display: none; }
-#equipo-perfiles > summary::after {
-  content: ""; width: .7rem; height: .7rem; flex: none; margin-inline-end: .5rem;
-  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
-  transform: rotate(45deg);
+.team-intro-text p { margin-bottom: 0; }
+.team-logo { justify-self: center; width: min(100%, 260px); height: auto; }
+.equipo-pregunta { margin: 0 0 .25rem; font: 400 clamp(1.5rem, 2.6vw, 2rem)/1.2 Georgia, serif; }
+.equipo-respuesta { margin: 0 0 1rem; }
+@media (max-width: 650px) {
+  .team-intro { grid-template-columns: 1fr; gap: 1rem; }
+  .team-logo { justify-self: start; width: min(175px, 100%); }
 }
-#equipo-perfiles[open] > summary::after { transform: rotate(225deg); }
-#equipo-perfiles > summary:focus-visible { outline: 2px solid var(--leaf); outline-offset: 4px; }
-#equipo-perfiles[open] > summary { margin-bottom: 1rem; }
-.team-intro { max-width: 700px; margin-bottom: 24px; }
 .profiles { display: grid; gap: 24px; }
 .profile { display: grid; grid-template-columns: clamp(112px,15vw,172px) minmax(0,720px); gap: clamp(16px,3vw,40px); align-items: start; padding-top: 22px; border-top: 1px solid var(--line); }
 .profile img { border-radius: 5px; width: 100%; height: auto; display: block; }
@@ -127,11 +124,12 @@ footer .logo-ecosonus img { filter: brightness(0) invert(1); }
 .cover figcaption { position: static; border-radius: 0; }
 .territorio-apertura { min-width: 0; }
 .territorio-relato { min-width: 0; }
-.foto-villa { display: block; width: min(220px, 100%); height: auto; border-radius: 5px; }
-.territorio-apertura .foto-villa { margin-top: 1rem; }
-@media (min-resolution: 2dppx) {
-  .foto-villa { width: min(164px, 100%); }
+.foto-proyecto { width: min(100%, 291px); margin: 1.15rem 0 0; }
+.foto-proyecto img {
+  display: block; width: 100%; height: auto; aspect-ratio: 291 / 222;
+  object-fit: cover; border-radius: 5px;
 }
+.foto-proyecto figcaption { margin-top: .45rem; color: var(--muted); font-size: .875rem; line-height: 1.4; }
 .mapa-metodo { grid-column: 1 / -1; min-width: 0; }
 footer .wrap { flex-direction: row; align-items: center; }
 footer #corte { margin-inline-start: auto; text-align: end; }
