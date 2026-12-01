@@ -5,7 +5,7 @@
   <meta name="theme-color" content="#173e36">
   <title>Las aves de Villa Tusán · Inventario acústico</title>
   <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="estilo.css?v=c9184fbd0d">
   <style>
     .nota-inventario { max-width: 78ch; margin: 10px 0 24px; }
     .tabla-parques { border-collapse: collapse; width: 100%; text-align: left; font-size: .95rem; }
@@ -16,6 +16,10 @@
     .tabla-parques .local-park th { font-weight: 700; }
     .tabla-parques small { display: block; line-height: 1.3; margin-top: .25rem; }
     @media (max-width: 520px) { .tabla-parques { font-size: .86rem; } .tabla-parques th, .tabla-parques td { padding: .48em .28em; } }
+    .foto-proyecto { width: min(100%, 252px); margin: 1.15rem 0 0; }
+    .foto-proyecto img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 16; object-fit: cover; }
+    .team-intro .team-logo { width: min(100%, 156px); height: auto; }
+    @media (max-width: 650px) { .team-intro .team-logo { width: min(100%, 126px); } }
   </style>
 </head>
 <body>
@@ -40,7 +44,7 @@
     <section id="territorio" class="texto-proyecto texto-territorio" aria-labelledby="titulo-territorio">
       <div class="territorio-apertura"><p class="kicker" data-t="territorio">El territorio</p><h2 id="titulo-territorio" data-t="jardin">Villa Tusán, raíces peruano-chinas en el valle del Rímac</h2>
         <figure class="foto-proyecto">
-          <img src="fotos/villa-tusan.webp" alt="Fachada y jardines de Villa Tusán, con los cerros al fondo" data-alt="fotoVilla" width="291" height="222" loading="lazy">
+          <img src="fotos/villa-tusan.webp" alt="Fachada y jardines de Villa Tusán, con los cerros al fondo" data-alt="fotoVilla" width="252" height="192" loading="lazy">
           <figcaption><span data-t="pieCasa">Casa club de Villa Tusán.</span> <span data-t="fuenteCasa">Fuente:</span> <a href="https://ccpch.com/" data-t="nombreCentro">Centro Cultural Peruano Chino</a>.</figcaption>
         </figure>
       </div>
@@ -52,7 +56,7 @@
     </section>
     <section id="monitoreo" class="texto-proyecto" aria-labelledby="titulo-monitoreo"><div><p class="kicker" data-t="trabajo">Trabajo de campo</p><h2 id="titulo-monitoreo" data-t="como">Cómo identificamos nuestras aves</h2>
         <figure class="foto-proyecto">
-          <img src="fotos/instalacion-audiomoth.jpg" alt="Una persona fija una grabadora AudioMoth al tronco de un árbol." data-alt="altInstalacion" width="1600" height="1200" loading="lazy">
+          <img src="fotos/instalacion-audiomoth.jpg" alt="Una persona fija una grabadora AudioMoth al tronco de un árbol." data-alt="altInstalacion" width="252" height="192" loading="lazy">
           <figcaption><span data-t="pieInstalacion">Instalación de una grabadora AudioMoth.</span> <span data-t="creditoInstalacion">Foto: Ecosonus.</span></figcaption>
         </figure>
       </div>
@@ -85,10 +89,10 @@
         <h2 id="titulo-nosotros" data-t="nosotros">Sobre nosotros</h2>
         <p data-t="organizacion">Ecosonus estudia la biodiversidad de América Latina a través del sonido y trabaja con comunidades locales para que sus registros sirvan a la conservación. En Villa Tusán realizamos de forma voluntaria el monitoreo acústico de las aves y elaboramos esta guía.</p>
         </div>
-        <img class="team-logo" src="ecosonus.png" width="2048" height="308" alt="Ecosonus" loading="lazy">
+        <img class="team-logo" src="ecosonus.png" width="156" height="23" alt="Ecosonus" loading="lazy">
       </div>
       <div id="equipo-perfiles">
-        <p class="equipo-pregunta" data-t="quienesSomos">¿Quiénes somos?</p>
+        <p class="equipo-pregunta"><strong data-t="quienesSomos">¿Quiénes somos?</strong></p>
         <p class="equipo-respuesta" data-t="vecinos">Tus vecinos de Villa Tusán.</p>
         <div class="profiles">
           <article class="profile"><img src="equipo/jaqueline.webp" alt="" width="215" height="283" loading="lazy"><div><h3>Jaqueline Garcia Yi</h3><p data-t="bioJ">De raíces peruano-chinas, Jaqueline es cofundadora de Ecosonus. Desde pequeña le encantan las plantas y los animales. Cuenta con un doctorado en Economía Ambiental (Universidad Leibniz de Hannover, Alemania) y tres maestrías: en Ecología (Universidad de Maine, EE. UU.), Manejo de Organizaciones Internacionales (SDA Bocconi, Italia) y Ciencia de Datos (Universidad de Harvard, EE. UU.). Tras trabajar como investigadora en Alemania y liderar proyectos internacionales en las Naciones Unidas durante casi dos décadas, hoy dedica su experiencia principalmente a la enseñanza universitaria y a impulsar la conservación mediante la bioacústica.</p><a class="perfil-link" data-contact="linkedinJaqueline">LinkedIn <span aria-hidden="true">↗</span></a></div></article>
