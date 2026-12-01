@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173e36">
+  <title>Las aves de Villa Tusán · Inventario acústico</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="estilo.css">
+  <style>
+    .nota-inventario { max-width: 78ch; margin: 10px 0 24px; }
+    .tabla-parques { border-collapse: collapse; width: 100%; text-align: left; font-size: .95rem; }
+    .tabla-parques th, .tabla-parques td { padding: .65em .55em; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tabla-parques thead th { font-size: .87rem; }
+    .tabla-parques tbody th { font-weight: 450; }
+    .tabla-parques .local-park { background: var(--soft); }
+    .tabla-parques .local-park th { font-weight: 700; }
+    .tabla-parques small { display: block; line-height: 1.3; margin-top: .25rem; }
+    @media (max-width: 520px) { .tabla-parques { font-size: .86rem; } .tabla-parques th, .tabla-parques td { padding: .48em .28em; } }
+  </style>
+</head>
+<body>
+<header class="mast"><div class="wrap bar public-bar">
+  <a class="brand public-brand" href="#inicio"><img src="ecosonus.png" width="2048" height="308" alt="Ecosonus"><span>Villa Tusán</span></a>
+  <nav class="sections-nav" data-aria="nav" aria-label="Secciones"><a href="#aves" data-t="aves">Aves</a><a href="#mapa" data-t="mapa">Mapa</a><a href="#nosotros" data-t="nosotros">Sobre nosotros</a><a href="#participa" data-t="participa">Participa</a></nav>
+  <nav class="languages" data-aria="idioma" aria-label="Idioma">
+    <a href="?lang=es" hreflang="es" lang="es">Español</a><a href="?lang=zh" hreflang="zh" lang="zh-Hans">中文</a><a href="?lang=en" hreflang="en" lang="en">English</a><a href="?lang=de" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</div></header>
+<main id="inicio">
+  <section class="hero"><div class="wrap hero-grid">
+    <div class="hero-text"><p class="kicker"><span data-t="kicker">Inventario acústico · Lima, Perú</span><span aria-hidden="true">　/　</span><span data-t="beta">Versión piloto</span></p>
+      <h1><span data-t="hero">Las aves de</span><br><em>Villa Tusán</em></h1><p data-t="intro">Una guía para reconocer las aves que habitan nuestras áreas verdes y jardines en Ate, en el límite con Chaclacayo.</p>
+      <a class="button marfil" href="#aves"><span data-t="explorar">Explorar las especies</span><span aria-hidden="true">↓</span></a>
+      <p id="avisoChino" lang="zh-Hans" hidden>中文版建设中</p>
+    </div><figure class="cover" id="portada"><img loading="eager" src="fotos/Burhinus_superciliaris.jpg" alt="Alcaraván huerequeque"><figcaption>Alcaraván huerequeque · <a href="https://commons.wikimedia.org/wiki/File:Peruvian_Thick-knee_(Burhinus_superciliaris).jpg">Dominic Sherony</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption></figure>
+  </div></section>
+  <div class="wrap">
+    <div class="dates"><span id="periodo">Fechas con audios revisados · 20 set. 2026 – 1 oct. 2026</span></div>
+    <div class="metrics" id="indicadores"><div class="metric"><b id="totalEspecies">18</b><span data-t="metEspecies">Especies confirmadas</span></div><div class="metric"><b id="totalEquipos">2</b><span data-t="metEquipos">Grabadoras AudioMoth instaladas</span></div><div class="metric"><b id="totalVu">1</b><span data-t="metVu">Especie vulnerable (VU) · UICN mundial</span></div><div class="metric"><b id="totalHoras">217</b><span data-t="metHoras">Esfuerzo acústico · horas grabadas</span></div></div>
+    <section id="territorio" class="texto-proyecto texto-territorio" aria-labelledby="titulo-territorio">
+      <div class="territorio-apertura"><p class="kicker" data-t="territorio">El territorio</p><h2 id="titulo-territorio" data-t="jardin">Villa Tusán, raíces peruano-chinas en el valle del Rímac</h2>
+        <img class="foto-villa" src="fotos/villa-tusan.webp" alt="Fachada y jardines de Villa Tusán, con los cerros al fondo" data-alt="fotoVilla" width="291" height="222" loading="lazy">
+      </div>
+      <div class="territorio-relato">
+        <p data-t="historia">El Centro Cultural Peruano Chino nació en 1981 para reunir a la comunidad peruano-china. En 1988 comenzó a desarrollar Villa Tusán con una cancha de fulbito. Con los años, la sede se convirtió en un lugar donde las familias comparten encuentros, deporte y tradiciones.</p>
+        <p><span data-t="introVerdeDato">Villa Tusán se encuentra en Ate, en el límite con Chaclacayo, en el valle del Rímac. En 2023, Ate contaba con 2,47 m² de área verde por habitante, un 13 % menos que el promedio de Lima Metropolitana.</span><sup><a href="#fuente-areas-verdes">1</a></sup><span data-t="introVerdeFinal"> En un distrito con poco espacio verde, vale la pena mirar más de cerca lo que conservamos dentro de Villa Tusán. Los mismos árboles que dan sombra a los socios y sus familias cuando caminan o descansan al aire libre también ofrecen alimento y refugio a las aves.</span></p><p data-t="introAves">Las aves son indicadoras del estado de su entorno. Algunas buscan insectos entre las hojas, otras se alimentan de frutos y muchas anidan entre las ramas o en los orificios de los árboles. Este inventario pone al alcance de los socios y sus familias un registro de las aves cuya presencia hemos confirmado en una evaluación inicial. Con el tiempo, esperamos ampliarlo con grabaciones de distintas épocas del año y de otros sectores de Villa Tusán.</p><p class="caption" id="fuente-areas-verdes">¹ <span data-t="introFuente">Ministerio del Ambiente del Perú. Anuario estadístico del sector Ambiente 2024, cuadro 97. Datos de 2023. La diferencia porcentual se calculó a partir de las cifras publicadas.</span> <a href="https://sinia.minam.gob.pe/sites/default/files/archivos/public/docs/ANUARIO%20ESTAD%C3%8DSTICO%20DEL%20SECTOR%20AMBIENTE%202024.pdf" data-t="introAnuario">Consultar el anuario (PDF)</a></p>
+        <div class="refs"><a href="https://ccpch.blogspot.com/p/nosotros.html" data-t="historiaEnlace">La historia de Villa Tusán contada por el propio centro</a></div>
+      </div>
+    </section>
+    <section id="monitoreo" class="texto-proyecto" aria-labelledby="titulo-monitoreo"><div><p class="kicker" data-t="trabajo">Trabajo de campo</p><h2 id="titulo-monitoreo" data-t="como">Cómo identificamos nuestras aves</h2></div>
+      <div><p data-t="metodo">Un ave puede pasar inadvertida entre las ramas y aun así podemos reconocerla por su canto. Con esa idea iniciamos el monitoreo acústico pasivo en Villa Tusán. Instalamos dos grabadoras AudioMoth junto al reservorio de riego, en la parte alta del club. Allí, el club ha venido apoyando a la Municipalidad de Ate en la creación y ampliación de áreas verdes.</p><p data-t="seguimiento">Durante cerca de dos semanas, las grabadoras captaron los cantos y las llamadas de las aves sin perturbarlas. Entre ambas reunieron 217 horas de grabación. Con ayuda de la inteligencia artificial seleccionamos fragmentos de audio y luego los escuchamos para confirmar qué especies estaban presentes.</p><p data-t="resultadoPiloto">En esta evaluación inicial confirmamos 18 especies de aves junto al reservorio. Esta cifra podría aumentar con nuevas grabaciones. En las áreas verdes de la zona baja, que aún no se han incluido en la evaluación, quedan aves por descubrir.</p></div>
+    <div class="mapa-metodo"><div id="mapa" data-aria="mapArea" aria-label="Mapa del área de monitoreo"></div><p class="caption" id="pieMapa"></p><div class="refs" id="enlaceMapa"></div></div>
+    </section>
+    <section id="aves"><div class="heading"><div><p class="kicker" data-t="guia">Guía de campo</p><h2 data-t="confirmadas">Especies confirmadas</h2></div>
+      <label class="search"><span data-t="busca">Buscar un ave</span><input type="search" id="buscar" data-ph="buscarEn" placeholder="Nombre común o científico"></label></div>
+      <p data-t="guiaIntro" class="nota-inventario">Entre las aves que registramos se encuentra el alcaraván huerequeque (Burhinus superciliaris), clasificado como Vulnerable (VU) en la Lista Roja mundial de la UICN.</p>
+      <a class="refs" data-t="enlaceVu" href="https://datazone.birdlife.org/species/factsheet/peruvian-thick-knee-burhinus-superciliaris">Consultar la evaluación del huerequeque</a><p data-t="guiaUso" class="nota-inventario">Puedes buscar cada especie por su nombre común o científico. En su ficha encontrarás una fotografía e información sobre dónde vive, qué come, cuándo suele estar activa y dónde buscarla. Para familiarizarte con su canto o su llamada, puedes escuchar una grabación pública de referencia de categoría A. Debajo de cada fotografía y de cada audio figura el crédito de su autor.</p><div class="tools"><span id="conteo" aria-live="polite">18 de 18 especies</span><label><input type="checkbox" id="soloAudio"> <span data-t="conAudio">Con audio publicado</span></label></div>
+      <div id="tarjetas" class="cards"></div><button class="more" id="mas" type="button" data-t="mas">Mostrar más especies</button>
+      
+    </section>
+    <section id="comparacion" class="park-comparison" aria-labelledby="titulo-comparacion">
+      <div class="comparison-summary"><h2 id="titulo-comparacion" data-t="compTitulo">¿Cuántas especies de aves se han identificado en Villa Tusán y en otros parques de Lima?</h2><p data-t="compContexto">La tabla presenta el resultado de Villa Tusán junto con los registros de cinco parques evaluados por la Municipalidad de Lima. Uno de ellos es el Parque Los Anillos, también en Ate.</p><p data-t="compNota">La comparación es referencial. En Villa Tusán usamos grabadoras en un solo sector entre septiembre y octubre de 2026. En los cinco parques, la Municipalidad combinó conteos de campo y observaciones directas entre diciembre de 2019 y febrero de 2020. Cada cifra corresponde, por tanto, a las especies detectadas con esos métodos y en esas fechas.</p></div>
+      <figure class="comparison-figure"><figcaption id="titulo-tabla-parques" data-t="compEtiqueta">Especies de aves registradas por área verde</figcaption><table class="tabla-parques" aria-labelledby="titulo-tabla-parques">
+        <thead><tr><th scope="col" data-t="areaVerde">Área verde</th><th scope="col" data-t="distrito">Distrito</th><th scope="col" data-t="compRegistradas">Especies registradas</th></tr></thead>
+        <tbody><tr class="local-park"><th scope="row" data-t="villaSector">Villa Tusán · zona del reservorio de riego</th><td><strong>Ate</strong></td><td><strong>18</strong><small data-t="compPiloto">Evaluación inicial · septiembre–octubre de 2026</small></td></tr>
+          <tr><th scope="row">Bosque de Ancón</th><td>Ancón</td><td><strong>57</strong></td></tr>
+          <tr><th scope="row">Parque Zonal Huáscar</th><td>Villa El Salvador</td><td><strong>38</strong></td></tr>
+          <tr><th scope="row">Parque de la Exposición</th><td>Cercado de Lima</td><td><strong>28</strong></td></tr>
+          <tr><th scope="row">Parque Zonal Huayna Cápac</th><td>San Juan de Miraflores</td><td><strong>23</strong></td></tr>
+          <tr><th scope="row">Parque Los Anillos</th><td>Ate</td><td><strong>19</strong></td></tr>
+        </tbody></table></figure>
+      <div class="comparison-notes"><p class="caption"><span data-t="compFuente">Fuente de los datos de los cinco parques. Municipalidad de Lima, Evaluación ornitológica en parques zonales y metropolitanos de Lima, marzo de 2020.</span> <a href="datos/Evaluacion_ornitologica_parques_Lima.pdf#page=16" data-t="compPdf">Ver la figura 1 del informe, página 16 (PDF)</a></p></div>
+    </section>
+    <section id="nosotros" class="sobre" aria-labelledby="titulo-nosotros">
+      <div class="team-intro">
+        <h2 id="titulo-nosotros" data-t="nosotros">Sobre nosotros</h2>
+        <p data-t="organizacion">Ecosonus estudia la biodiversidad de América Latina a través del sonido y trabaja con comunidades locales para que sus registros sirvan a la conservación. En Villa Tusán participamos de forma voluntaria en el monitoreo acústico de las aves y en la elaboración de esta guía.</p>
+      </div>
+      <details id="equipo-perfiles">
+        <summary data-t="quienesSomos">¿Quiénes somos?</summary>
+        <div class="profiles">
+          <article class="profile"><img src="equipo/jaqueline.webp" alt="" width="215" height="283" loading="lazy"><div><h3>Dra. Jaqueline Garcia Yi</h3><p data-t="bioJ">De raíces peruano-chinas, Jaqueline es cofundadora de Ecosonus. Desde muy pequeña le encantan las plantas y los animales. Su formación incluye un doctorado en Economía Ambiental (Universidad Leibniz de Hannover, Alemania) y tres maestrías: en Ecología (Universidad de Maine, EE. UU.), Manejo de Organizaciones Internacionales (SDA Bocconi, Italia) y Ciencia de Datos (Universidad de Harvard, EE. UU.). Tras trabajar como investigadora en Alemania y liderar proyectos internacionales en las Naciones Unidas durante casi dos décadas, hoy dedica su experiencia a la enseñanza universitaria y a impulsar la conservación mediante la bioacústica.</p><a class="perfil-link" data-contact="linkedinJaqueline">LinkedIn <span aria-hidden="true">↗</span></a></div></article>
+          <article class="profile"><img src="equipo/hendrik.webp" alt="" width="896" height="1188" loading="lazy"><div><h3>Hendrik Walcher</h3><p data-t="bioH">Nacido en Alemania y peruano de corazón, Hendrik es observador de aves de toda la vida y cuenta con amplia experiencia de campo en ornitología y ecoacústica. Realizó estudios de pregrado y de maestría en Ecología en la Universidad de Recursos Naturales y Ciencias de la Vida de Viena (Austria). Cuenta con un segundo título de pregrado en Arte, con especialización en audio y acústica, de la Universidad Bauhaus de Weimar (Alemania). Representa en Austria a Quiet Parks International. Por una grabación de la naturaleza realizada en Perú, ganó el primer lugar (Silver Fox Award) de la Wildlife Sound Recording Society, la Sociedad de Grabación de Sonidos de la Vida Silvestre de Inglaterra. Cofundador de Ecosonus, hoy lidera el trabajo de campo de nuestros proyectos bioacústicos.</p><a class="perfil-link" href="https://www.linkedin.com/in/hendrik-w-022033162/" data-contact="linkedinHendrik">LinkedIn <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </details>
+    </section>
+    <section id="participa" class="participacion"><div><h2 data-t="ayudar">¿Cómo puedes ayudar ahora?</h2><p data-t="aportar">Si ves un ave en Villa Tusán, puedes tomarle una foto. Si escuchas su canto o su llamada, puedes grabarlo con tu celular. Tanto las fotos como los audios son bienvenidos en nuestro archivo comunitario.</p><p data-t="aportarDetalle">Envíanos tu foto o audio y dinos con qué nombre quieres aparecer en los créditos. Si recuerdas la fecha y el sector de Villa Tusán donde viste o escuchaste al ave, incluye esos datos también.</p><a class="button" id="enviarFoto" href="mailto:info@ecosonus.org?subject=Foto%20o%20audio%20de%20aves%20de%20Villa%20Tusan&amp;body=Adjunto%20mi%20foto%20o%20audio%20para%20el%20archivo%20comunitario%20de%20aves%20de%20Villa%20Tusan.%0D%0A%0D%0ANombre%20para%20los%20cr%C3%A9ditos%3A%20%0D%0AFecha%3A%20%0D%0ASector%20de%20Villa%20Tusan%3A%20" data-t="enviarFoto">Enviar una foto o un audio por correo</a></div>
+      <div id="contacto"><h2 data-t="contactar">Mantente informado y contáctanos</h2><p data-t="contactoTexto">Sigue a Ecosonus en LinkedIn para conocer las novedades del proyecto y las especies que se incorporen a la guía. Si tienes una pregunta sobre el inventario, escríbenos.</p><a id="correo"></a><br><a class="perfil-link" data-contact="linkedinEcosonus" data-t="sigue">Seguir a Ecosonus en LinkedIn</a></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap"><div class="footer-brand"><a class="logo-ecosonus" href="https://www.ecosonus.org/"><img src="ecosonus.png" alt="Ecosonus" width="2048" height="308" loading="lazy"></a><span>Villa Tusán · <span data-t="inventario">Inventario inicial de aves</span></span></div><span id="corte">Actualización · 30 nov. 2026</span></div></footer>
+<dialog id="ficha" aria-labelledby="nombreFicha"><div id="contenido"></div></dialog>
+<script src="vendor/leaflet.js"></script>
+<script src="comun.js"></script>
+<script src="campana.js"></script>
+<script src="catalogo.js"></script>
+<script src="idiomas.js"></script>
+<script src="aves-idiomas.js"></script>
+<script src="catalogo-adiciones.js"></script>
+<script src="contacto.js"></script>
+<script src="mapa-local.js"></script>
+<script src="macaulay.js"></script>
+<script src="audios-publicos.js"></script>
+<script src="tablero.js"></script>
+</body>
+</html>

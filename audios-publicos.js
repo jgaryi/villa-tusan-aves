@@ -1,0 +1,200 @@
+window.AUDIOS_PUBLICOS = {
+  "Amazilis amazilia": {
+    "archivo": "audio/XC155493.mp3",
+    "autor": "Meena Haribal",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/155493",
+    "codigo": "XC155493",
+    "lugar": "Pucusana, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Anairetes reguloides": {
+    "archivo": "audio/XC3457.mp3",
+    "autor": "Nick Athanas",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/3457",
+    "codigo": "XC3457",
+    "lugar": "Santa Eulalia road, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Athene cunicularia": {
+    "archivo": "audio/XC47205.mp3",
+    "autor": "Niels Krabbe",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/47205",
+    "codigo": "XC47205",
+    "lugar": "Cusco: Laguna Pampamarca (Tungasuca)",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Burhinus superciliaris": {
+    "archivo": "audio/XC47177.mp3",
+    "autor": "Andrew Spencer",
+    "licencia": "CC BY-NC-ND 2.5",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-nd/2.5/",
+    "fuente": "https://xeno-canto.org/47177",
+    "codigo": "XC47177",
+    "lugar": "Pantanos de Villa, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Coereba flaveola": {
+    "archivo": "audio/XC112602.mp3",
+    "autor": "Adrian Eisen Rupp",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/112602",
+    "codigo": "XC112602",
+    "lugar": "Amazonia Lodge, Alto Madre de Dios",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Columbina cruziana": {
+    "archivo": "audio/XC221403.mp3",
+    "autor": "Peter Boesman",
+    "licencia": "CC BY-NC-ND 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "fuente": "https://xeno-canto.org/221403",
+    "codigo": "XC221403",
+    "lugar": "Lomas de Lachay, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Conirostrum cinereum": {
+    "archivo": "audio/XC221454.mp3",
+    "autor": "Peter Boesman",
+    "licencia": "CC BY-NC-ND 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "fuente": "https://xeno-canto.org/221454",
+    "codigo": "XC221454",
+    "lugar": "Lomas de Lachay, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Dives warczewiczi": {
+    "archivo": "audio/XC672302.mp3",
+    "autor": "Aldo Fernández M.",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/672302",
+    "codigo": "XC672302",
+    "lugar": "Otuzco, Otuzco, La Libertad",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Nycticorax nycticorax": {
+    "archivo": "audio/XC257328.mp3",
+    "autor": "John V. Moore",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/257328",
+    "codigo": "XC257328",
+    "lugar": "Manabí: La Segua marsh (Chone lakes)",
+    "pais": "EC",
+    "calidad": 5
+  },
+  "Parabuteo unicinctus": {
+    "archivo": "audio/XC196286.mp3",
+    "autor": "Renzo P. Piana",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/196286",
+    "codigo": "XC196286",
+    "lugar": "Lima, San Isidro, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Pygochelidon cyanoleuca": {
+    "archivo": "audio/XC1185159.mp3",
+    "autor": "Étienne Leroy",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/1185159",
+    "codigo": "XC1185159",
+    "lugar": "Chaullay, La Convención Province, Cusco",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Spinus magellanicus": {
+    "archivo": "audio/XC672319.mp3",
+    "autor": "Aldo Fernández M.",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/672319",
+    "codigo": "XC672319",
+    "lugar": "Otuzco, Otuzco, La Libertad- Sector San Remigio",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Sporophila telasco": {
+    "archivo": "audio/XC117167.mp3",
+    "autor": "Renzo P. Piana",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/117167",
+    "codigo": "XC117167",
+    "lugar": "Puerto Viejo Wetlands, Lima.",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Thraupis episcopus": {
+    "archivo": "audio/XC5558.mp3",
+    "autor": "Willem-Pier Vellinga",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/5558",
+    "codigo": "XC5558",
+    "lugar": "trail to Q.Shambo, Zona Reservada Laquipampa, Ferrenafe, Lambayeque",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Troglodytes aedon": {
+    "archivo": "audio/XC377484.mp3",
+    "autor": "Scott Olmstead",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/377484",
+    "codigo": "XC377484",
+    "lugar": "Lomas de Lachay, Lima",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Volatinia jacarina": {
+    "archivo": "audio/XC257148.mp3",
+    "autor": "Daniel F. Lane",
+    "licencia": "CC BY-NC-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "fuente": "https://xeno-canto.org/257148",
+    "codigo": "XC257148",
+    "lugar": "Loreto: 3 km SE of Jeberos",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Zenaida meloda": {
+    "archivo": "audio/XC8661.mp3",
+    "autor": "Willem-Pier Vellinga",
+    "licencia": "CC BY-NC-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "fuente": "https://xeno-canto.org/8661",
+    "codigo": "XC8661",
+    "lugar": "Quebrada Negrahuasi, Zona Reservada Laquipampa, Ferrenafe, Lambayeque",
+    "pais": "PE",
+    "calidad": 5
+  },
+  "Zonotrichia capensis": {
+    "archivo": "audio/XC232610.mp3",
+    "autor": "Peter Boesman",
+    "licencia": "CC BY-NC-ND 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "fuente": "https://xeno-canto.org/232610",
+    "codigo": "XC232610",
+    "lugar": "Santa Eulalia Valley, Lima",
+    "pais": "PE",
+    "calidad": 5
+  }
+};
