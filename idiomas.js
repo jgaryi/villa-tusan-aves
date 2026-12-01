@@ -115,7 +115,7 @@ window.IDIOMAS = {
     "compIntro": "En Villa Tusán confirmamos 18 especies de aves durante una primera evaluación en el área junto al reservorio de riego, en la parte alta del club. Este número podría aumentar con nuevas grabaciones en la misma zona y al explorar otras áreas verdes de Villa Tusán.",
     "compEtiqueta": "Especies de aves registradas por área verde",
     "compSector": "Ate · zona del reservorio",
-    "compNota": "La comparación es referencial. En Villa Tusán usamos grabadoras en un solo sector entre septiembre y octubre de 2026. En los cinco parques, la Municipalidad combinó conteos de campo y observaciones directas entre diciembre de 2019 y febrero de 2020. Cada cifra corresponde, por tanto, a las especies detectadas con esos métodos y en esas fechas y no son directamente comparables.",
+    "compNota": "En Villa Tusán usamos grabadoras en un solo sector entre septiembre y octubre de 2026. En los cinco parques, la Municipalidad combinó conteos de campo y observaciones directas entre diciembre de 2019 y febrero de 2020. Cada cifra corresponde, por tanto, a las especies detectadas con esos métodos y en esas fechas y son referenciales, no son directamente comparables.",
     "compFuente": "Fuente de los datos de los cinco parques. Municipalidad de Lima, Evaluación ornitológica en parques zonales y metropolitanos de Lima, marzo de 2020.",
     "fotoML": "Abrir foto en Macaulay Library",
     "galeriaML": "Explorar fotos y sonidos en Macaulay Library",
