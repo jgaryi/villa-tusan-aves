@@ -139,7 +139,7 @@ window.IDIOMAS = {
     "guiaIntro": "Entre las aves que registramos se encuentra el alcaraván huerequeque (Burhinus superciliaris), clasificado como Vulnerable (VU) en la Lista Roja mundial de la UICN.",
     "lugarMetodo": "Instalamos las grabadoras en la zona del reservorio de riego, en la parte alta de Villa Tusán. Allí, el club ha venido apoyando a la Municipalidad de Ate en la creación y ampliación de áreas verdes.",
     "aportarDetalle": "Envíanos tu foto o audio y dinos con qué nombre quieres aparecer en los créditos. Si recuerdas la fecha y el sector de Villa Tusán donde viste o escuchaste al ave, incluye esos datos también.",
-    "compContexto": "La tabla presenta el resultado de Villa Tusán junto con los registros de cinco parques evaluados por la Municipalidad de Lima. Uno de ellos es el Parque Los Anillos, también en Ate.",
+    "compContexto": "La tabla muestra cuántas especies de aves se han registrado hasta el momento en Villa Tusán y cuántas se registraron en cinco parques evaluados por la Municipalidad de Lima. Uno de ellos es el Parque Los Anillos, también en Ate.",
     "areaVerde": "Área verde",
     "distrito": "Distrito",
     "compRegistradas": "Especies registradas",
