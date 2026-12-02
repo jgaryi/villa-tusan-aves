@@ -118,7 +118,7 @@ window.IDIOMAS = {
     "alejar": "Alejar",
     "perfil": "Perfil de {nombre} en LinkedIn",
     "inventario": "Inventario inicial de aves",
-    "compTitulo": "¿Cuántas especies se han registrado hasta ahora?",
+    "compTitulo": "¿Cuántas especies hemos registrado hasta ahora?",
     "compSubtitulo": "Villa Tusán y otros parques de Lima",
     "compIntro": "En Villa Tusán confirmamos 18 especies de aves durante una primera evaluación en el área junto al reservorio de riego, en la parte alta del club. Este número podría aumentar con nuevas grabaciones en la misma zona y al explorar otras áreas verdes de Villa Tusán.",
     "compEtiqueta": "Especies de aves registradas por área verde",
