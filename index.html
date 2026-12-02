@@ -22,10 +22,17 @@
     @media (max-width: 650px) { .team-intro .team-logo { width: min(100%, 126px); } }
     #comparacion [data-t="compSubtitulo"],
     #nosotros .equipo-respuesta {
-    font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
-    font-weight: 600;
-    line-height: 1.35;
-}
+      font-size: clamp(1.125rem, 1rem + 0.5vw, 1.25rem);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    #nosotros .equipo-pregunta [data-t="vecinos"] {
+      display: block;
+    }
+    
+    #comparacion [data-t="compContexto"] + [data-t="compNota"] {
+      margin-top: 1.25rem;
+    }
   </style>
 </head>
 <body>
